@@ -31,6 +31,8 @@
 
 * Сформировать отчет и разместить его в своем репозитории на github.
 
-В качестве опорного примера для выполнения лабораторной работы можно использовать – https://github.com/ugapanyuk/ml_course/blob/master/labs/eda_visualization.ipynb 
+Средства и способы визуализации данных можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2020/wiki/VISUAL)
+
+В качестве опорного примера для выполнения лабораторной работы можно использовать [пример.](https://github.com/ugapanyuk/ml_course/blob/master/labs/eda_visualization.ipynb) 
 
 Дополнительно примеры решения задач, содержащие визуализацию, можно посмотреть в репозитории курса mlcourse.ai - https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)  
