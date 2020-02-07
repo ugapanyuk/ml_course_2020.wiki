@@ -4,7 +4,7 @@
 
 ## Лабораторные работы:
 
-1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course/wiki/LAB_MMO__EDA_VISUALIZATION)
+1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO__EDA_VISUALIZATION)
 
 ## Домашнее задание:
 
