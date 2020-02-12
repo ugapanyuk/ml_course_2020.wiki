@@ -1,6 +1,7 @@
 # Репозиторий курса "Методы машинного обучения", магистратура, 2 семестр.
 
 ## Лекции:
+1. [Структура курса.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/mmo_lect_1.pdf) [Методологии анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/ml_methodology.pdf)
 
 ## Лабораторные работы:
 
