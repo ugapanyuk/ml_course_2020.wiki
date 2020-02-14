@@ -20,6 +20,8 @@
 ### Задание:
 
 * Выбрать набор данных (датасет). Вы можете найти список свободно распространяемых датасетов [здесь.](https://github.com/ugapanyuk/ml_course_2020/wiki/DSLIST) 
+* Для первой лабораторной работы рекомендуется использовать датасет без пропусков в данных, например из [Scikit-learn.](https://scikit-learn.org/stable/datasets/index.html#toy-datasets)
+* Пример преобразования датасетов Scikit-learn в Pandas Dataframe можно посмотреть [здесь.](https://github.com/ugapanyuk/ml_course_2020/blob/master/ds/sklearn_datasets.ipynb)
 
 Для лабораторных работ не рекомендуется выбирать датасеты большого размера.
 
