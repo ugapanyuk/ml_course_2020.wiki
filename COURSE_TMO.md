@@ -8,6 +8,7 @@
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO__EDA_VISUALIZATION)
 1. [Изучение библиотек обработки данных](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO__PANDAS)
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_MISSING)
 
 ## Курсовая работа:
 
