@@ -16,7 +16,8 @@
 
 Условие задания - https://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_english/assignments_demo/assignment01_pandas_uci_adult.ipynb?flush_cache=true 
 
-Набор данных можно скачать здесь - https://archive.ics.uci.edu/ml/datasets/Adult 
+Официальный датасет находится здесь, но данные и заголовки хранятся отдельно - https://archive.ics.uci.edu/ml/datasets/Adult 
+Готовый набор данных для лабораторной работы удобнее скачать здесь - https://raw.githubusercontent.com/Yorko/mlcourse.ai/master/data/adult.data.csv (удобнее сохранить данную ссылку как файл)
 
 Пример решения задания - https://www.kaggle.com/kashnitsky/a1-demo-pandas-and-uci-adult-dataset-solution 
 
