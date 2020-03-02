@@ -5,8 +5,9 @@
 
 Рекомендуется использовать средства на основе ноутбуков:
 
-* https://colab.research.google.com (облачный сервис)
-* https://datalore.io (облачный сервис)
+* https://colab.research.google.com (облачный сервис от Google)
+* https://datalore.io (облачный сервис от JetBrains)
+* https://notebooks.azure.com (облачный сервис от Microsoft, есть поддержа Python, R, F#)
 * https://github.com/jupyterlab/jupyterlab (локальная установка)
 * https://jupyter.org (локальная установка)
 
