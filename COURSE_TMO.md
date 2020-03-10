@@ -5,6 +5,7 @@
 1. [Библиотеки обработки данных для языка Python](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/pandas_lect_2020.pdf)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/missing/handling_missing_norm.ipynb)
 1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/ml_methodology_base.pdf) [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/knn/knn.ipynb)
+1. [Оценка качества моделей машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/metrics/metrics.ipynb)
 
 ## Лабораторные работы:
 
