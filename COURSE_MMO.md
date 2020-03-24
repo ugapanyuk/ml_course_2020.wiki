@@ -12,6 +12,7 @@
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO__EDA_VISUALIZATION)
 1. [Изучение библиотек обработки данных](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO__PANDAS)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_MISSING)
+1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_KNN)
 
 ## Домашнее задание:
 
