@@ -17,6 +17,8 @@
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict.csv)
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict_Ver1.1.csv)
 1. https://www.kaggle.com/lava18/google-play-store-apps
+1. https://www.kaggle.com/rubenssjr/brasilian-houses-to-rent
+1. https://www.kaggle.com/jessemostipak/hotel-booking-demand
 
 ### Вариант №2. 
 
@@ -28,6 +30,8 @@
 1. https://www.kaggle.com/fivethirtyeight/fivethirtyeight-comic-characters-dataset (файл marvel-wikia-data.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all_extended.csv)
-1. https://www.kaggle.com/mehdidag/black-friday
 1. https://www.kaggle.com/san-francisco/sf-restaurant-scores-lives-standard
 1. https://www.kaggle.com/mathan/fifa-2018-match-statistics
+1.
+1.
+1.
