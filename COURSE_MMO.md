@@ -2,8 +2,9 @@
 
 ## Лекции:
 
-#### Видеотрансляции лекций (начиная с 6) планируется публиковать на youtube - 
-https://www.youtube.com/playlist?list=PL9vFTJYocFHr0Uz_IJT9ILt0Q7zRrIQTN
+#### Видеотрансляции лекций (начиная с 6) планируется публиковать на youtube - https://www.youtube.com/playlist?list=PL9vFTJYocFHr0Uz_IJT9ILt0Q7zRrIQTN
+
+### Конспекты лекций:
 
 1. [Структура курса.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/mmo_lect_1.pdf)
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/pandas_lect_2020.pdf)
