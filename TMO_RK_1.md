@@ -28,7 +28,7 @@
 1. https://www.kaggle.com/fivethirtyeight/fivethirtyeight-comic-characters-dataset (файл marvel-wikia-data.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all_extended.csv)
-1. https://www.kaggle.com/mehdidag/black-friday
+1. https://www.kaggle.com/rhuebner/human-resources-data-set
 1. https://www.kaggle.com/san-francisco/sf-restaurant-scores-lives-standard
 1. https://www.kaggle.com/mathan/fifa-2018-match-statistics
 
@@ -42,7 +42,7 @@
 1. https://www.kaggle.com/fivethirtyeight/fivethirtyeight-comic-characters-dataset (файл marvel-wikia-data.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all.csv)
 1. https://www.kaggle.com/noriuk/us-education-datasets-unification-project (файл states_all_extended.csv)
-1. https://www.kaggle.com/mehdidag/black-friday
+1. https://www.kaggle.com/rhuebner/human-resources-data-set
 1. https://www.kaggle.com/san-francisco/sf-restaurant-scores-lives-standard
 1. https://www.kaggle.com/mathan/fifa-2018-match-statistics
 
