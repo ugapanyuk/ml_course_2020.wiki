@@ -4,6 +4,8 @@
 
 #### Видеотрансляции лекций (начиная с 6) планируется публиковать на youtube - https://www.youtube.com/playlist?list=PL9vFTJYocFHraaWneVN02j-GplnPKN2oU
 
+## Конспекты лекций:
+
 1. [Структура курса.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/tmo_lect_1.pdf) 
 1. [Библиотеки обработки данных для языка Python](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/pandas_lect_2020.pdf)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/missing/handling_missing_norm.ipynb)
