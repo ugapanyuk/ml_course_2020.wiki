@@ -5,20 +5,20 @@
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/pandas_lect_2020.pdf)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/missing/handling_missing_norm.ipynb)
 1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/ml_methodology_base.pdf) [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/knn/knn.ipynb)
-1. [Оценка качества моделей машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/metrics/metrics.ipynb)
-1. [Подбор гиперпараметров модели и кросс-валидация](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/crossval/crossval.ipynb)
+1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/metrics/metrics.ipynb)
+1. [Подбор гиперпараметров модели и кросс-валидация.](https://github.com/ugapanyuk/ml_course_2020/blob/master/common/notebooks/crossval/crossval.ipynb)
 
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO__EDA_VISUALIZATION)
-1. [Изучение библиотек обработки данных](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO__PANDAS)
-1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_MISSING)
-1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_KNN)
+1. [Изучение библиотек обработки данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO__PANDAS)
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_MISSING)
+1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_KNN)
 
 ## Домашнее задание:
 
 ## Рубежные контроли:
-1. [Задания для РК №1](https://github.com/ugapanyuk/ml_course_2020/wiki/MMO_RK_1)
+1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2020/wiki/MMO_RK_1)
 
 ## Требования к распределенному экзамену:
 
