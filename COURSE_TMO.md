@@ -21,6 +21,7 @@
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_KNN)
 
 ## Курсовая работа:
+1. [Задание на курсовую работу](https://github.com/ugapanyuk/ml_course_2020/wiki/TMO_KURS)
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2020/wiki/TMO_RK_1)
