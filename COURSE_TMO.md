@@ -12,6 +12,7 @@
 1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/ml_methodology_base.pdf) [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/knn/knn.ipynb)
 1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/metrics/metrics.ipynb)
 1. [Подбор гиперпараметров модели и кросс-валидация.](https://github.com/ugapanyuk/ml_course_2020/blob/master/common/notebooks/crossval/crossval.ipynb)
+1. [Градиентный спуск и линейные модели машинного обучения](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/linear/linear.ipynb)
 
 ## Лабораторные работы:
 
