@@ -3,13 +3,13 @@
 #### Видеотрансляции лекций планируется публиковать на youtube - https://www.youtube.com/playlist?list=PL9vFTJYocFHqU-Jj_0tiOinZiUYTZA57s
 
 ## Лекции:
-1. [Введение в гибридные интеллектуальные информационные системы (ГИИС)](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/mad_lect_1.pdf) - 8 апреля 2020 года.
-1. [Векторизованное представление текстов](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/lect3/mad_lect_3.pdf) - 22 апреля 2020 года.
+1. Занятие 1. [Введение в гибридные интеллектуальные информационные системы (ГИИС)](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/mad_lect_1.pdf) - 8 апреля 2020 года.
+1. Занятие 3. [Векторизованное представление текстов](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/lect3/mad_lect_3.pdf) - 22 апреля 2020 года.
 
 
 ## Семинары:
-1. [Введение в гибридные интеллектуальные информационные системы (ГИИС)](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/mad_sem_1.pdf) - 15 апреля 2020 года.
-1. [Векторизованное представление текстов](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/mad/notebooks/text/text.ipynb) - 22 апреля 2020 года.
+1. Занятие 2. [Введение в гибридные интеллектуальные информационные системы (ГИИС)](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/mad_sem_1.pdf) - 15 апреля 2020 года.
+1. Занятие 3. [Векторизованное представление текстов](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/mad/notebooks/text/text.ipynb) - 22 апреля 2020 года.
 
 
 ## Материалы:
