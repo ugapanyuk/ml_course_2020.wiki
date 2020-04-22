@@ -9,7 +9,6 @@
 
 ## Семинары:
 1. Занятие 2. [Введение в гибридные интеллектуальные информационные системы (ГИИС)](https://github.com/ugapanyuk/ml_course_2020/blob/master/mad/mad_sem_1.pdf) - 15 апреля 2020 года.
-1. Занятие 3. [Векторизованное представление текстов](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/mad/notebooks/text/text.ipynb) - 22 апреля 2020 года.
 
 
 ## Материалы:
