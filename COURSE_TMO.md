@@ -7,7 +7,7 @@
 ### Конспекты лекций:
 
 1. [Структура курса.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/tmo_lect_1.pdf) 
-1. [Библиотеки обработки данных для языка Python](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/pandas_lect_2020.pdf)
+1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/pandas_lect_2020.pdf)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/missing/handling_missing_norm.ipynb)
 1. [Методологии и основные задачи анализа данных и машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/blob/master/pres/ml_methodology_base.pdf) [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/knn/knn.ipynb)
 1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/metrics/metrics.ipynb)
@@ -15,7 +15,7 @@
 1. [Градиентный спуск и линейные модели машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/linear/linear.ipynb)
 1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/svm/svm.ipynb)
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/trees/trees.ipynb)
-1. [Ансамбли моделей машинного обучения. Часть 1](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
+1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
 
 ## Лабораторные работы:
 
