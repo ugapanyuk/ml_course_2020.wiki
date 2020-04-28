@@ -15,6 +15,7 @@
 1. [Градиентный спуск и линейные модели машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/linear/linear.ipynb)
 1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/svm/svm.ipynb)
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/trees/trees.ipynb)
+1. [Ансамбли моделей машинного обучения. Часть 1](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
 
 ## Лабораторные работы:
 
