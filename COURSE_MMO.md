@@ -16,6 +16,7 @@
 1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/svm/svm.ipynb)
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/trees/trees.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
+1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_2.ipynb)
 
 ## Лабораторные работы:
 
@@ -24,9 +25,11 @@
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_MISSING)
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_KNN)
 1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_TREES)
-
+1. [Ансамбли моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_MMO_ENSEMBLES)
 
 ## Домашнее задание:
+- [Условия домашнего задания.](https://github.com/ugapanyuk/ml_course_2020/wiki/MMO_DZ)
+- [Опорный пример для выполнения проекта по анализу данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/projectexample/project_clas_regr.ipynb)
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2020/wiki/MMO_RK_1)
