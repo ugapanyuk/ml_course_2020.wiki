@@ -16,7 +16,7 @@
 1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/svm/svm.ipynb)
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/trees/trees.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
-1. [Ансамбли моделей машинного обучения. Часть 2.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_2.ipynb)
+1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_2.ipynb)
 
 ## Лабораторные работы:
 
@@ -25,7 +25,7 @@
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_MISSING)
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_KNN)
 1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_TREES)
-1. [Ансамбли моделей машинного обучения](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_ENSEMBLES)
+1. [Ансамбли моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2020/wiki/LAB_TMO_ENSEMBLES)
 
 ## Курсовой проект:
 - [Задание на курсовой проект.](https://github.com/ugapanyuk/ml_course_2020/wiki/TMO_KURS)
