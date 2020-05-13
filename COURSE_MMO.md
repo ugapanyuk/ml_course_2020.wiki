@@ -17,7 +17,7 @@
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/trees/trees.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_2.ipynb)
-1. Часть 1. [Выделение признаков из текстовых данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/nb/nb.ipynb) Часть 2. [Наивный байесовский классификатор.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course/blob/master/common/notebooks/nb/nb.ipynb)
+1. Часть 1. [Выделение признаков из текстовых данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/text/text.ipynb) Часть 2. [Наивный байесовский классификатор.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/nb/nb.ipynb)
 
 
 ## Лабораторные работы:
