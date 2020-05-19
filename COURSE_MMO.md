@@ -18,7 +18,7 @@
 1. [Ансамбли моделей машинного обучения. Часть 1.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_1.ipynb)
 1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_2.ipynb)
 1. Часть 1. [Выделение признаков из текстовых данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/text/text.ipynb) Часть 2. [Наивный байесовский классификатор.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/nb/nb.ipynb)
-
+1. [Кластеризация.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/cluster/cluster.ipynb)
 
 ## Лабораторные работы:
 
@@ -35,6 +35,7 @@
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2020/wiki/MMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/ml_course_2020/wiki/MMO_RK_2)
 
 ## Требования к распределенному экзамену:
 
