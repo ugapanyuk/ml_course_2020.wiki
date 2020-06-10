@@ -39,6 +39,9 @@
 
 ## Материалы к экзамену:
 
+1. [Вопросы к экзамену](https://github.com/ugapanyuk/ml_course_2020/wiki/EXAM_TMO_QUESTIONS)
+1. [Задачи к экзамену](https://github.com/ugapanyuk/ml_course_2020/blob/master/exam/tmo/tmo_tasks_2020.pdf)
+
 ## Полезные ссылки:
 1. [Используемое программное обеспечение](https://github.com/ugapanyuk/ml_course_2020/wiki/IDE)
 1. [Карта методов scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
