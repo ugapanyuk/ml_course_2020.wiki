@@ -20,6 +20,7 @@
 1. Часть 1. [Выделение признаков из текстовых данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/text/text.ipynb) Часть 2. [Наивный байесовский классификатор.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/nb/nb.ipynb)
 1. [Кластеризация.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/cluster/cluster.ipynb)
 1. [Методы снижения размерности.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/dims/dims.ipynb)
+1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/recom/recom.ipynb)
 
 ## Лабораторные работы:
 
