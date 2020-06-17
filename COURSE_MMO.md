@@ -19,6 +19,7 @@
 1. [Ансамбли моделей машинного обучения. Часть 2. AutoML.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/ensembles/ensembles_part_2.ipynb)
 1. Часть 1. [Выделение признаков из текстовых данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/text/text.ipynb) Часть 2. [Наивный байесовский классификатор.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/nb/nb.ipynb)
 1. [Кластеризация.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/cluster/cluster.ipynb)
+1. [Методы снижения размерности.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2020/blob/master/common/notebooks/dims/dims.ipynb)
 
 ## Лабораторные работы:
 
